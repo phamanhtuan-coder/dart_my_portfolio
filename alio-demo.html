@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alio · Live API demo</title>
+<style>
+:root{color-scheme:light dark;font:1rem/1.55 system-ui,sans-serif}
+body{margin:0;padding:clamp(1rem,5vw,4rem)}
+main{max-width:42rem;margin:auto}
+h1{font:clamp(2.2rem,7vw,4rem)/1.1 Georgia,serif;margin:1.2rem 0 .6rem}
+dl{padding:1rem;border:1px solid GrayText;border-radius:.75rem}
+dt{font-weight:bold}dd{margin:0 0 .75rem;overflow-wrap:anywhere}
+dd:last-child{margin-bottom:0}
+button{font:inherit;padding:.55rem .9rem;margin:.4rem .65rem .25rem 0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid Highlight;outline-offset:4px}
+small{display:block;margin-top:1rem}
+</style>
+<main>
+<a href="./" id="back">Back to portfolio</a>
+<button type="button" id="language" aria-label="Chuyển sang tiếng Việt">Tiếng Việt</button>
+<h1 id="title">Alio · Live API demo</h1>
+<p id="intro">Two read-only requests to the Go backend on Render. The first run can take about a minute while the free service wakes up.</p>
+<button type="button" id="run">Run API checks</button>
+<section aria-live="polite" aria-atomic="true">
+<p id="status"></p>
+<dl id="checks" hidden>
+<dt><code>GET /health</code></dt><dd id="health"></dd>
+<dt><code>GET /api/auth/me</code></dt><dd id="auth"></dd>
+</dl>
+</section>
+<small id="scope">No login or personal data is needed. This demo does not include chat or voice calls and is separate from production.</small>
+</main>
+<script>
+const api = 'https://go-alio-staging-render-b1a9f66.onrender.com';
+const copy = {
+ en: {back:'Back to portfolio', title:'Alio · Live API demo', intro:'Two read-only requests to the Go backend on Render. The first run can take about a minute while the free service wakes up.', run:'Run API checks', scope:'No login or personal data is needed. This demo does not include chat or voice calls and is separate from production.', running:'Checking the live API…', pass:'Both checks passed.', unexpected:'One or more responses did not match expectations.', fail:'The API did not respond. Try again in a moment.', ok:'API is running', denied:'Login required, as expected', expected:'Expected HTTP'},
+ vi: {back:'Về portfolio', title:'Alio · Demo API trực tiếp', intro:'Gửi hai yêu cầu chỉ đọc đến backend Go trên Render. Lần đầu có thể mất khoảng một phút để máy chủ miễn phí khởi động.', run:'Chạy kiểm tra API', scope:'Không cần đăng nhập hay dữ liệu cá nhân. Demo không có nhắn tin hoặc gọi thoại và tách biệt với production.', running:'Đang kiểm tra API…', pass:'Cả hai bước đều đạt.', unexpected:'Có phản hồi không đúng kỳ vọng.', fail:'Chưa nhận được phản hồi từ API. Bạn thử lại sau ít giây nhé.', ok:'API đang chạy', denied:'Yêu cầu đăng nhập, đúng kỳ vọng', expected:'HTTP kỳ vọng'}
+};
+const get = id => document.getElementById(id);
+let lang = navigator.language.toLowerCase().startsWith('vi') ? 'vi' : 'en';
+let state = '', result;
+function render() {
+ const t = copy[lang];
+ document.documentElement.lang = lang;
+ document.title = t.title;
+ for (const id of ['back','title','intro','run','scope']) get(id).textContent = t[id];
+ get('language').textContent = lang === 'en' ? 'Tiếng Việt' : 'English';
+ get('language').setAttribute('aria-label', lang === 'en' ? 'Chuyển sang tiếng Việt' : 'Switch to English');
+ get('run').disabled = state === 'running';
+ get('status').textContent = t[state] || '';
+ get('checks').hidden = !result;
+ if (result) {
+   get('health').textContent = 'HTTP ' + result.health + ' · ' + (result.ok ? t.ok : t.expected + ' 200');
+   get('auth').textContent = 'HTTP ' + result.auth + ' · ' + (result.auth === 401 ? t.denied : t.expected + ' 401');
+ }
+}
+get('language').onclick = () => { lang = lang === 'en' ? 'vi' : 'en'; render(); };
+get('run').onclick = async () => {
+ if (state === 'running') return;
+ state = 'running'; result = undefined; render();
+ const controller = new AbortController();
+ const timeout = setTimeout(() => controller.abort(), 80000);
+ const options = {credentials:'omit', cache:'no-store', signal:controller.signal};
+ try {
+   const health = await fetch(api + '/health', options);
+   const body = health.ok ? await health.json() : null;
+   const auth = await fetch(api + '/api/auth/me', options);
+   result = {health:health.status, ok:health.status === 200 && body?.status === 'ok', auth:auth.status};
+   state = result.ok && result.auth === 401 ? 'pass' : 'unexpected';
+ } catch (_) { state = 'fail'; }
+ finally { clearTimeout(timeout); render(); }
+};
+render();
+</script>
+</html>

@@ -346,7 +346,7 @@ ajO(a){var s,r,q=a.graphemeLayoutBounds,p=B.b.ct(q,t.i)
 q=p.a
 s=J.bC(q)
 r=p.$ti.y[1]
-return new A.jS(new A.w(r.a(s.j(q,0)),r.a(s.j(q,1)),r.a(s.j(q,2)),r.a(s.j(q,3))),new A.br(J.a3(a.graphemeClusterTextRange.start),J.a3(a.graphemeClusterTextRange.end)),B.iw[J.a3(a.dir.value)])},
+return new A.jS(new A.w(r.a(s.j(q,0)),r.a(s.j(q,1)),r.a(s.j(q,2)),r.a(s.j(q,3))),new A.br(J.a3(a.graphemeClusterTextRange.start),J.a3(a.graphemeClusterTextRange.end)),B.iv[J.a3(a.dir.value)])},
 ayH(a){var s,r="chromium/canvaskit.js"
 switch(a.a){case 0:s=A.c([],t.s)
 if(A.am1())s.push(r)
@@ -14955,7 +14955,7 @@ _.dx=$},
 z7:function z7(){},
 LK:function LK(){},
 ajw(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f
-if(a==null)a=B.iy
+if(a==null)a=B.ix
 s=J.bC(a)
 r=s.gF(a)-1
 q=A.bd(0,null,!1,t.LQ)
@@ -15147,7 +15147,7 @@ r.gCf()
 q.sCf(r.gCf())
 r.gC9()
 q.sC9(r.gC9())
-s.ky(B.iy,q)
+s.ky(B.ix,q)
 s.saQ(b.gaQ())
 s.sbE(b.gbE())
 s.fx=b.gac9()
@@ -23534,7 +23534,7 @@ Ea(a){var s,r,q,p,o,n,m,l=A.c([],t.Lx)
 for(s=a.a,r=J.bC(s),q=a.$ti.y[1],p=0;p<r.gF(s);++p){o=q.a(r.j(s,p))
 n=o.rect
 m=J.a3(o.dir.value)
-l.push(new A.e1(n[0],n[1],n[2],n[3],B.iw[m]))}return l},
+l.push(new A.e1(n[0],n[1],n[2],n[3],B.iv[m]))}return l},
 d2(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
@@ -30068,7 +30068,7 @@ m=A.qX(s.j(0,"fontWeightIndex"))
 l=m!=null?A.amh(m):"normal"
 r=A.afy(s.j(0,"fontSize"))
 if(r==null)r=null
-p=new A.a3i(new A.S_(r,l,A.cq(s.j(0,"fontFamily")),B.D6[o],B.iw[n]))
+p=new A.a3i(new A.S_(r,l,A.cq(s.j(0,"fontFamily")),B.D6[o],B.iv[n]))
 break
 case"TextInput.clearClient":p=B.yv
 break
@@ -54106,7 +54106,7 @@ q.aD=b.cQ
 q.cy=b.c
 q.a9=b.eu
 q.X=b.cr
-q.a1l(a==null?B.iy:a)
+q.a1l(a==null?B.ix:a)
 if(s!==r)q.K4()},
 ab4(a){return this.ky(null,a)},
 PQ(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6=this,b7={}
@@ -66482,7 +66482,7 @@ gpv(){return A.azo()},
 Zq(){if(this.x)return
 this.tk()},
 PP(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=this,b=null,a=c.c
-if(a===-1||c.d===-1||c.b.length===0)return new A.ks(b,b,B.cV,B.ix,c.b.length!==0)
+if(a===-1||c.d===-1||c.b.length===0)return new A.ks(b,b,B.cV,B.iw,c.b.length!==0)
 if(!c.as){a=c.Ff(c.d,a)
 c.d=a
 c.c=c.Ff(c.c,a)}s=c.b[c.d].gq()
@@ -69167,7 +69167,7 @@ q=A.adV(o).z
 if(q==null)q=A.L(o).T.z
 if(q==null)q=B.F
 return s.qo(A.aqG(p,p,q,!0,p,new A.a7x(this,a),o,!1,p,p,r,B.jA,!0,t.H))},
-a9P(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=B.d.nC(B.h.k(B.b.kj(B.iv,a)+1),2,"0"),g=j.fv(a.a.toUpperCase()),f=a.b,e=a.c
+a9P(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=B.d.nC(B.h.k(B.b.kj(B.iz,a)+1),2,"0"),g=j.fv(a.a.toUpperCase()),f=a.b,e=a.c
 f=j.nm(j.a.c?e:f,27)
 e=a.d
 s=a.e
@@ -69183,8 +69183,10 @@ m.toString
 m=A.L(m).ax.a===B.r?B.av:B.au
 q.push(A.bj(n,i,new A.j(!0,m,i,i,i,i,12,B.iq,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i)))}l=A.dD(A.c([g,B.fI,f,B.e9,e,B.bs,A.jf(q,B.by,5,10)],r),B.a2,i,B.G,B.Z)
 g=A.c([],r)
-if(a.Q!=null){if(a.as==null)f=j.a.c?"M\u1edf demo":"Open demo"
-else if(a.ay==="SIGN-IN PAGE")f=j.a.c?"Xem trang \u0111\u0103ng nh\u1eadp":"Open sign-in page"
+if(a.Q!=null){f=a.ay
+if(f==="LIVE API DEMO")f=j.a.c?"M\u1edf demo API":"Open API demo"
+else if(a.as==null)f=j.a.c?"M\u1edf demo":"Open demo"
+else if(f==="SIGN-IN PAGE")f=j.a.c?"Xem trang \u0111\u0103ng nh\u1eadp":"Open sign-in page"
 else f=j.a.c?"M\u1edf trang gi\u1edbi thi\u1ec7u":"Open landing page"
 f=A.bj(f,i,i)
 g.push(new A.vb(!0,new A.a7r(j,a),i,i,i,i,i,i,!1,i,!0,i,new A.KE(f,B.lk,i,i,i),i))}g.push(A.GZ(B.Bv,A.bj(j.a.c?"Xem chi ti\u1ebft":"View project",i,i),new A.a7s(j,a)))
@@ -69207,13 +69209,13 @@ r=l.a.c?"Link c\xf4ng khai \u0111\u01b0\u1ee3c ki\u1ec3m tra ng\xe0y 08/12/2026.
 q=l.c
 q.toString
 j=A.c([j,B.e9,i,B.bs,h,B.fH,g,B.wc,A.bj(r,k,A.c9(k,k,A.L(q).ax.a===B.r?B.av:B.au,k,k,k,k,k,k,k,k,12,k,k,k,k,1.62,!0,k,k,k,k,k,k,k,k)),B.wd],s)
-for(p=0;p<11;++p){m=B.iv[p]
+for(p=0;p<11;++p){m=B.iz[p]
 i=l.x
 h=!0
 if(i!=="All")if(m.a!==i)i=i==="Live"&&m.Q!=null
 else i=h
 else i=h
-if(i)j.push(l.a9P(m))}if(l.x==="Live"&&B.b.di(B.iv,new A.a7q())){i=l.a.c?"Ch\u01b0a x\xe1c minh \u0111\u01b0\u1ee3c demo c\xf4ng khai. B\u1ea1n v\u1eabn c\xf3 th\u1ec3 xem ph\u1ea7n m\xf4 t\u1ea3 d\u1ef1 \xe1n.":"No public demo has been verified yet. The case notes are still available."
+if(i)j.push(l.a9P(m))}if(l.x==="Live"&&B.b.di(B.iz,new A.a7q())){i=l.a.c?"Ch\u01b0a x\xe1c minh \u0111\u01b0\u1ee3c demo c\xf4ng khai. B\u1ea1n v\u1eabn c\xf3 th\u1ec3 xem ph\u1ea7n m\xf4 t\u1ea3 d\u1ef1 \xe1n.":"No public demo has been verified yet. The case notes are still available."
 h=l.c
 h.toString
 j.push(A.bj(i,k,A.c9(k,k,A.L(h).ax.a===B.r?B.av:B.au,k,k,k,k,k,k,k,k,15,k,k,k,k,1.62,!0,k,k,k,k,k,k,k,k)))}return l.wu(new A.fm(A.dD(j,B.a2,k,B.G,B.Z),l.e))},
@@ -69337,8 +69339,10 @@ h=A.Z(new A.a8(h,k.gOj(),q),q.h("av.E"))
 g.push(A.jf(h,B.by,7,7))
 h=A.kA(A.dD(g,B.a2,l,B.G,B.bl),l,480)
 r=A.c([],r)
-if(j.Q!=null){if(s)g=k.a.c?"M\u1edf demo \u0111ang ch\u1ea1y":"Open live demo"
-else if(j.ay==="SIGN-IN PAGE")g=k.a.c?"Xem trang \u0111\u0103ng nh\u1eadp":"Open sign-in page"
+if(j.Q!=null){g=j.ay
+if(g==="LIVE API DEMO")g=k.a.c?"M\u1edf demo API":"Open API demo"
+else if(s)g=k.a.c?"M\u1edf demo \u0111ang ch\u1ea1y":"Open live demo"
+else if(g==="SIGN-IN PAGE")g=k.a.c?"Xem trang \u0111\u0103ng nh\u1eadp":"Open sign-in page"
 else g=k.a.c?"M\u1edf trang gi\u1edbi thi\u1ec7u":"Open landing page"
 r.push(A.x_(A.bj(g,l,l),l,new A.a7u(k,j)))}if(j.z!=null)r.push(A.x_(A.bj(k.a.c?"M\u1edf repo":"Open repository",l,l),l,new A.a7v(k,j)))
 r.push(A.x_(A.bj(k.a.c?"\u0110\xf3ng":"Close",l,l),l,new A.a7w(a)))
@@ -72499,44 +72503,6 @@ B.DI=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.Dp=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.Ey=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
 B.Ck=s([B.DI,B.Dp,B.Ey],t.zg)
-B.DH=s(["Flutter","Riverpod","REST","Socket.IO"],t.s)
-B.E5=s(["Appointment updates and terminal status are synchronized over Socket.IO.","Booking check-in was consolidated; app resume triggers a refresh and reconnect uses backoff."],t.s)
-B.Es=s(["\u0110\u1ed3ng b\u1ed9 c\u1eadp nh\u1eadt l\u1ecbch h\u1eb9n v\xe0 tr\u1ea1ng th\xe1i thi\u1ebft b\u1ecb qua Socket.IO.","Gom lu\u1ed3ng check-in l\u1ecbch h\u1eb9n; khi quay l\u1ea1i app th\xec l\xe0m m\u1edbi d\u1eef li\u1ec7u v\xe0 th\u1eed k\u1ebft n\u1ed1i l\u1ea1i theo backoff."],t.s)
-B.I7=new A.dZ("Mobile","Salon & spa POS","POS cho salon & spa","Flutter workflows for appointments, walk-in check-in and staff operations.","Lu\u1ed3ng Flutter cho \u0111\u1eb7t l\u1ecbch, check-in t\u1ea1i qu\u1ea7y v\xe0 v\u1eadn h\xe0nh nh\xe2n s\u1ef1.","Worked on booking, staff availability, ticketing and check-in across roles. The product also integrates QR/barcode scanning and thermal printing. This is a work summary, not a public source repository.","Tham gia ph\xe1t tri\u1ec3n \u0111\u1eb7t l\u1ecbch, l\u1ecbch r\u1ea3nh nh\xe2n vi\xean, qu\u1ea3n l\xfd l\u01b0\u1ee3t v\xe0 check-in theo vai tr\xf2. S\u1ea3n ph\u1ea9m c\u0169ng t\xedch h\u1ee3p qu\xe9t QR/m\xe3 v\u1ea1ch v\xe0 in nhi\u1ec7t. \u0110\xe2y l\xe0 t\xf3m t\u1eaft c\xf4ng vi\u1ec7c, kh\xf4ng ph\u1ea3i repo c\xf4ng khai.",B.DH,B.E5,B.Es,null,null,null,"D\u1ef1 \xe1n n\u1ed9i b\u1ed9, kh\xf4ng c\xf3 sandbox c\xf4ng khai. Flutter Lab d\xf9ng d\u1eef li\u1ec7u m\xf4 ph\u1ecfng \u0111\u1ec3 minh ho\u1ea1 c\xe1ch ph\u1ee5c h\u1ed3i k\u1ebft n\u1ed1i.","Internal work; no public sandbox. The public Flutter lab illustrates the connection-recovery pattern with synthetic data.","PRODUCT WORK","D\u1ef0 \xc1N S\u1ea2N PH\u1ea8M")
-B.Er=s(["NestJS","Next.js","Prisma","PostgreSQL"],t.s)
-B.CV=s(["NestJS resolves the tenant context and checks roles before protected operations.","End-to-end tests check that two tenants cannot see each other\u2019s categories; Prisma migrations scope unique constraints by tenant."],t.s)
-B.D7=s(["NestJS x\xe1c \u0111\u1ecbnh tenant v\xe0 ki\u1ec3m tra vai tr\xf2 tr\u01b0\u1edbc c\xe1c thao t\xe1c \u0111\u01b0\u1ee3c b\u1ea3o v\u1ec7.","Test end-to-end ki\u1ec3m tra hai tenant kh\xf4ng xem \u0111\u01b0\u1ee3c danh m\u1ee5c c\u1ee7a nhau; migration Prisma gi\u1edbi h\u1ea1n r\xe0ng bu\u1ed9c duy nh\u1ea5t theo tenant."],t.s)
-B.Ic=new A.dZ("Backend","Multi-tenant CRM","CRM \u0111a t\u1ed5 ch\u1ee9c","NestJS APIs and a Next.js admin interface for shared business workflows.","API NestJS v\xe0 giao di\u1ec7n qu\u1ea3n tr\u1ecb Next.js cho c\xe1c nghi\u1ec7p v\u1ee5 d\xf9ng chung.","Worked across the API, Prisma models and administration UI. Tenant-aware data access and PostgreSQL row-level security helped separate data across organizations.","L\xe0m vi\u1ec7c \u1edf API, m\xf4 h\xecnh Prisma v\xe0 giao di\u1ec7n qu\u1ea3n tr\u1ecb. Truy c\u1eadp theo tenant v\xe0 ch\xednh s\xe1ch b\u1ea3o m\u1eadt theo h\xe0ng c\u1ee7a PostgreSQL h\u1ed7 tr\u1ee3 t\xe1ch d\u1eef li\u1ec7u gi\u1eefa c\xe1c t\u1ed5 ch\u1ee9c.",B.Er,B.CV,B.D7,null,null,null,null,null,"CASE STUDY","CASE STUDY")
-B.Cn=s(["Go","Next.js","PostgreSQL","Docker"],t.s)
-B.DB=s(["Go contributions include device registration, FCM and profile APIs; the app also supports per-room notification preferences.","Attachment validation and upload-size limits are covered by handler and service tests."],t.s)
-B.Dr=s(["\u0110\xf3ng g\xf3p Go g\u1ed3m API \u0111\u0103ng k\xfd thi\u1ebft b\u1ecb, FCM v\xe0 h\u1ed3 s\u01a1; \u1ee9ng d\u1ee5ng c\u0169ng c\xf3 t\xf9y ch\u1ecdn th\xf4ng b\xe1o theo ph\xf2ng.","Test \u1edf handler v\xe0 service ki\u1ec3m tra x\xe1c th\u1ef1c t\u1ec7p \u0111\xednh k\xe8m v\xe0 gi\u1edbi h\u1ea1n t\u1ea3i t\u1ec7p."],t.s)
-B.I5=new A.dZ("Backend","Alio \xb7 Real-time collaboration","Alio \xb7 C\u1ed9ng t\xe1c th\u1eddi gian th\u1ef1c","Go backend work for a self-hosted chat and voice platform.","Ph\xe1t tri\u1ec3n backend Go cho n\u1ec1n t\u1ea3ng chat v\xe0 g\u1ecdi tho\u1ea1i t\u1ef1 l\u01b0u tr\u1eef.","Worked on backend APIs for device registration, push notifications and profile workflows, in a system with a Next.js client and real-time communication.","Tham gia l\xe0m API \u0111\u0103ng k\xfd thi\u1ebft b\u1ecb, th\xf4ng b\xe1o \u0111\u1ea9y v\xe0 c\u1eadp nh\u1eadt h\u1ed3 s\u01a1 trong h\u1ec7 th\u1ed1ng c\xf3 giao di\u1ec7n Next.js v\xe0 giao ti\u1ebfp th\u1eddi gian th\u1ef1c.",B.Cn,B.DB,B.Dr,null,"https://alio-web.pages.dev/","Cloudflare Pages","Frontend Cloudflare Pages m\u1edf ra trang \u0111\u0103ng nh\u1eadp. Ch\u01b0a x\xe1c minh truy c\u1eadp sau \u0111\u0103ng nh\u1eadp, nh\u1eafn tin hay g\u1ecdi.","The Cloudflare Pages entry point opens to a sign-in screen. Access beyond that screen, messaging and calls are not verified.","SIGN-IN PAGE","TRANG \u0110\u0102NG NH\u1eacP")
-B.Eg=s(["Next.js","TypeScript","Supabase","Turborepo"],t.s)
-B.Dg=s(["School administrators can manage courses and lessons; parent and school views cover attendance.","The monorepo includes five role-specific portals and a Cloudflare Worker API gateway."],t.s)
-B.Eo=s(["Qu\u1ea3n tr\u1ecb tr\u01b0\u1eddng qu\u1ea3n l\xfd kh\xf3a h\u1ecdc v\xe0 b\xe0i h\u1ecdc; tr\u01b0\u1eddng v\xe0 ph\u1ee5 huynh c\xf3 m\xe0n h\xecnh theo d\xf5i \u0111i\u1ec3m danh.","Monorepo g\u1ed3m n\u0103m c\u1ed5ng theo vai tr\xf2 v\xe0 c\u1ed5ng API tr\xean Cloudflare Workers."],t.s)
-B.I9=new A.dZ("Web","Sapio \xb7 Learning management","Sapio \xb7 Qu\u1ea3n l\xfd h\u1ecdc t\u1eadp","A multi-portal system for students, teachers and school administrators.","H\u1ec7 th\u1ed1ng nhi\u1ec1u c\u1ed5ng cho h\u1ecdc vi\xean, gi\xe1o vi\xean v\xe0 qu\u1ea3n tr\u1ecb tr\u01b0\u1eddng.","Contributed to the shared monorepo and worked on backend services, the API gateway and Supabase integration. No customer or deployment claims are made here.","\u0110\xf3ng g\xf3p v\xe0o monorepo d\xf9ng chung, d\u1ecbch v\u1ee5 backend, c\u1ed5ng API v\xe0 t\xedch h\u1ee3p Supabase.",B.Eg,B.Dg,B.Eo,null,null,null,null,null,"CASE STUDY","CASE STUDY")
-B.Dn=s(["Next.js","Supabase","Tailwind CSS","FCM"],t.s)
-B.Dv=s(["Handles shared flower and seed inventory by role. OCR suggests entries from photos for human review before saving.","Source includes database migrations and browser notifications; the public link opens the introduction, not the private group data."],t.s)
-B.D_=s(["Qu\u1ea3n l\xfd t\u1ed3n hoa v\xe0 h\u1ea1t gi\u1ed1ng theo vai tr\xf2. OCR g\u1ee3i \xfd d\u1eef li\u1ec7u t\u1eeb \u1ea3nh \u0111\u1ec3 ng\u01b0\u1eddi d\xf9ng ki\u1ec3m tra tr\u01b0\u1edbc khi l\u01b0u.","Repo c\xf3 migration v\xe0 th\xf4ng b\xe1o tr\xecnh duy\u1ec7t; link c\xf4ng khai ch\u1ec9 m\u1edf trang gi\u1edbi thi\u1ec7u, kh\xf4ng m\u1edf d\u1eef li\u1ec7u nh\xf3m."],t.s)
-B.Ib=new A.dZ("Web","\u0110\xe0o Nguy\xean \xb7 Operations dashboard","\u0110\xe0o Nguy\xean \xb7 Dashboard v\u1eadn h\xe0nh","An admin workflow for data import, tracking and notifications.","Lu\u1ed3ng qu\u1ea3n tr\u1ecb cho nh\u1eadp d\u1eef li\u1ec7u, theo d\xf5i v\xe0 th\xf4ng b\xe1o.","Worked on spreadsheet import/export, database migrations and browser notifications for a web-based operations tool.","Tham gia nh\u1eadp/xu\u1ea5t b\u1ea3ng t\xednh, migration c\u01a1 s\u1edf d\u1eef li\u1ec7u v\xe0 th\xf4ng b\xe1o tr\xecnh duy\u1ec7t cho c\xf4ng c\u1ee5 v\u1eadn h\xe0nh tr\xean web.",B.Dn,B.Dv,B.D_,null,"https://garden.tekpulse.io.vn/","Vercel \xb7 Supabase","Trang gi\u1edbi thi\u1ec7u tr\xean Vercel m\u1edf c\xf4ng khai. C\xe1c lu\u1ed3ng cho th\xe0nh vi\xean c\u1ea7n \u0111\u0103ng nh\u1eadp v\xe0 ch\u01b0a \u0111\u01b0\u1ee3c ki\u1ec3m tra.","The Vercel landing page is public. Team workflows require sign-in and were not tested.","LIVE LANDING PAGE","TRANG GI\u1edaI THI\u1ec6U \u0110ANG M\u1ede")
-B.Ev=s(["Flutter","Dart","Tests","GitHub Actions"],t.s)
-B.DP=s(["The simulation keeps the last good data and caps retry delays after server failure.","Unit and widget tests cover transitions; the GitHub Actions verify run passed."],t.s)
-B.CT=s(["Demo gi\u1eef d\u1eef li\u1ec7u t\u1ed1t g\u1ea7n nh\u1ea5t v\xe0 gi\u1edbi h\u1ea1n th\u1eddi gian ch\u1edd th\u1eed l\u1ea1i khi m\xe1y ch\u1ee7 l\u1ed7i.","C\xf3 unit test v\xe0 widget test cho tr\u1ea1ng th\xe1i k\u1ebft n\u1ed1i; lu\u1ed3ng ki\u1ec3m tra GitHub Actions \u0111\xe3 qua."],t.s)
-B.Ie=new A.dZ("Mobile","Flutter Realtime Lab","Flutter Realtime Lab","A public, AI-assisted demo of offline states, retry and foreground refresh.","Demo c\xf4ng khai c\xf3 h\u1ed7 tr\u1ee3 AI v\u1ec1 m\u1ea5t m\u1ea1ng, th\u1eed l\u1ea1i v\xe0 l\xe0m m\u1edbi khi quay l\u1ea1i app.","The demo uses synthetic data to distinguish a device going offline from a server outage, with capped exponential backoff and deterministic tests. It contains no employer code.","Demo d\xf9ng d\u1eef li\u1ec7u m\xf4 ph\u1ecfng \u0111\u1ec3 ph\xe2n bi\u1ec7t thi\u1ebft b\u1ecb m\u1ea5t m\u1ea1ng v\u1edbi m\xe1y ch\u1ee7 l\u1ed7i, c\xf3 backoff gi\u1edbi h\u1ea1n v\xe0 ki\u1ec3m th\u1eed x\xe1c \u0111\u1ecbnh. Kh\xf4ng d\xf9ng code n\u1ed9i b\u1ed9.",B.Ev,B.DP,B.CT,"https://github.com/phamanhtuan-coder/flutter-realtime-lab",null,null,"Repo GitHub c\xf4ng khai c\xf3 \u1ea3nh, test v\xe0 h\u01b0\u1edbng d\u1eabn ch\u1ea1y m\xe1y local.","Public GitHub source, screenshot, and test suite. Run locally from the README.","PUBLIC SOURCE","M\xc3 NGU\u1ed2N M\u1ede XEM")
-B.Ci=s(["Responsive Web","Product Catalog"],t.s)
-B.b7=s([],t.s)
-B.Id=new A.dZ("Web","Scentio","Scentio","A fragrance catalog demo organized for product discovery.","Demo catalogue n\u01b0\u1edbc hoa, t\u1eadp trung v\xe0o lu\u1ed3ng kh\xe1m ph\xe1 s\u1ea3n ph\u1ea9m.","A TekPulse demo that presents a fragrance catalog on desktop and mobile. The public storefront is available for browsing; no claim is made about payments or order processing.","Demo TekPulse tr\xecnh b\xe0y catalogue n\u01b0\u1edbc hoa tr\xean desktop v\xe0 \u0111i\u1ec7n tho\u1ea1i. C\xf3 th\u1ec3 xem storefront c\xf4ng khai; kh\xf4ng x\xe1c nh\u1eadn thanh to\xe1n ho\u1eb7c x\u1eed l\xfd \u0111\u01a1n h\xe0ng.",B.Ci,B.b7,B.b7,null,"https://scentio.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
-B.DE=s(["Responsive Web","Service Website"],t.s)
-B.I6=new A.dZ("Web","An Nhi\xean Spa","An Nhi\xean Spa","A service discovery website for a sample spa brand.","Website gi\u1edbi thi\u1ec7u d\u1ecbch v\u1ee5 cho th\u01b0\u01a1ng hi\u1ec7u spa m\u1eabu.","This TekPulse demo organizes spa services and introductory content around a responsive layout. The public pages can be browsed; booking and form submissions are not part of this verification.","Demo TekPulse s\u1eafp x\u1ebfp d\u1ecbch v\u1ee5 v\xe0 n\u1ed9i dung gi\u1edbi thi\u1ec7u spa theo b\u1ed1 c\u1ee5c responsive. Trang c\xf4ng khai m\u1edf \u0111\u01b0\u1ee3c; ch\u01b0a x\xe1c minh g\u1eedi form ho\u1eb7c \u0111\u1eb7t l\u1ecbch.",B.DE,B.b7,B.b7,null,"https://spa.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
-B.Ed=s(["Landing Page","Responsive Web"],t.s)
-B.Ia=new A.dZ("Web","Northstar Studio","Northstar Studio","A responsive landing-page demo for a studio.","Demo landing page responsive cho m\u1ed9t studio.","A public TekPulse landing-page example. The focus is page hierarchy, service presentation and usability across screen sizes.","V\xed d\u1ee5 landing page c\xf4ng khai c\u1ee7a TekPulse, t\u1eadp trung v\xe0o ph\xe2n c\u1ea5p n\u1ed9i dung, gi\u1edbi thi\u1ec7u d\u1ecbch v\u1ee5 v\xe0 kh\u1ea3 n\u0103ng d\xf9ng tr\xean nhi\u1ec1u k\xedch c\u1ee1 m\xe0n h\xecnh.",B.Ed,B.b7,B.b7,null,"https://landing.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
-B.Eu=s(["Property Listings","Responsive Web"],t.s)
-B.I4=new A.dZ("Web","Real estate catalog","Catalogue b\u1ea5t \u0111\u1ed9ng s\u1ea3n","A sample property-listing site for browsing real-estate content.","Website m\u1eabu \u0111\u1ec3 duy\u1ec7t danh s\xe1ch b\u1ea5t \u0111\u1ed9ng s\u1ea3n.","A public TekPulse demonstration of property presentation and responsive listing layouts. It is a sample catalog, not a claim about current property availability.","Demo c\xf4ng khai c\u1ee7a TekPulse v\u1ec1 tr\xecnh b\xe0y v\xe0 b\u1ed1 c\u1ee5c danh s\xe1ch b\u1ea5t \u0111\u1ed9ng s\u1ea3n responsive. \u0110\xe2y l\xe0 catalogue m\u1eabu, kh\xf4ng x\xe1c nh\u1eadn t\xecnh tr\u1ea1ng giao d\u1ecbch.",B.Eu,B.b7,B.b7,null,"https://estate.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
-B.Ee=s(["Next.js","TypeScript","Supabase"],t.s)
-B.Dc=s(["The Next.js site has bilingual routing and a structured portfolio gallery with case-study pages.","The catalog includes pricing and custom quote flows; the site also has a lead intake flow."],t.s)
-B.Dq=s(["Website Next.js c\xf3 \u0111i\u1ec1u h\u01b0\u1edbng song ng\u1eef, danh m\u1ee5c d\u1ef1 \xe1n v\xe0 trang case study ri\xeang.","Catalogue c\xf3 b\u1ea3ng gi\xe1 v\xe0 lu\u1ed3ng b\xe1o gi\xe1 t\xf9y ch\u1ec9nh; website c\u0169ng c\xf3 lu\u1ed3ng ti\u1ebfp nh\u1eadn li\xean h\u1ec7."],t.s)
-B.I8=new A.dZ("Web","Aurora \xb7 TekPulse","Aurora \xb7 TekPulse","The bilingual studio site and project catalog.","Website studio song ng\u1eef v\xe0 catalogue d\u1ef1 \xe1n.","The site brought a studio introduction, bilingual navigation and selected work into a single Next.js experience. The former public VPS endpoint is not currently serving the application.","Website Next.js gom gi\u1edbi thi\u1ec7u studio, \u0111i\u1ec1u h\u01b0\u1edbng song ng\u1eef v\xe0 d\u1ef1 \xe1n ti\xeau bi\u1ec3u. \u0110\u1ecba ch\u1ec9 VPS c\xf4ng khai c\u0169 hi\u1ec7n ch\u01b0a ph\u1ee5c v\u1ee5 \u1ee9ng d\u1ee5ng.",B.Ee,B.Dc,B.Dq,null,null,null,null,null,"VPS OFFLINE","VPS T\u1ea0M D\u1eeaNG")
-B.iv=s([B.I7,B.Ic,B.I5,B.I9,B.Ib,B.Ie,B.Id,B.I6,B.Ia,B.I4,B.I8],A.ah("x<dZ>"))
 B.CI=s([4,9,14,19],t.t)
 B.Ef=s([137,80,78,71,13,10,26,10],t.Z)
 B.BD=new A.jV(0,"png")
@@ -72598,7 +72564,7 @@ B.n=new A.wZ(1,"downstream")
 B.Du=s([B.az,B.n],A.ah("x<wZ>"))
 B.ad=new A.x3(0,"rtl")
 B.P=new A.x3(1,"ltr")
-B.iw=s([B.ad,B.P],A.ah("x<x3>"))
+B.iv=s([B.ad,B.P],A.ah("x<x3>"))
 B.yQ=new A.lo(0,"auto")
 B.yR=new A.lo(1,"full")
 B.yS=new A.lo(2,"chromium")
@@ -72630,9 +72596,10 @@ B.DS=s([],t.tc)
 B.eY=s([],t.jl)
 B.E1=s([],t.wi)
 B.E0=s([],A.ah("x<aj5<@>>"))
-B.ix=s([],t.AO)
+B.iw=s([],t.AO)
 B.DZ=s([],t.D1)
-B.iy=s([],t.Y)
+B.ix=s([],t.Y)
+B.b7=s([],t.s)
 B.an=s([],t.oU)
 B.E3=s([],t.Lx)
 B.DU=s([],t.p)
@@ -72657,7 +72624,44 @@ B.iR=new A.eY(6,"scrollLockModifier")
 B.iS=new A.eY(7,"functionModifier")
 B.qI=new A.eY(8,"symbolModifier")
 B.lC=s([B.cH,B.cI,B.cJ,B.cK,B.iP,B.iQ,B.iR,B.iS,B.qI],A.ah("x<eY>"))
-B.iz=s([!0,!1],t.HZ)
+B.iy=s([!0,!1],t.HZ)
+B.DH=s(["Flutter","Riverpod","REST","Socket.IO"],t.s)
+B.E5=s(["Appointment updates and terminal status are synchronized over Socket.IO.","Booking check-in was consolidated; app resume triggers a refresh and reconnect uses backoff."],t.s)
+B.Es=s(["\u0110\u1ed3ng b\u1ed9 c\u1eadp nh\u1eadt l\u1ecbch h\u1eb9n v\xe0 tr\u1ea1ng th\xe1i thi\u1ebft b\u1ecb qua Socket.IO.","Gom lu\u1ed3ng check-in l\u1ecbch h\u1eb9n; khi quay l\u1ea1i app th\xec l\xe0m m\u1edbi d\u1eef li\u1ec7u v\xe0 th\u1eed k\u1ebft n\u1ed1i l\u1ea1i theo backoff."],t.s)
+B.I6=new A.dZ("Mobile","Salon & spa POS","POS cho salon & spa","Flutter workflows for appointments, walk-in check-in and staff operations.","Lu\u1ed3ng Flutter cho \u0111\u1eb7t l\u1ecbch, check-in t\u1ea1i qu\u1ea7y v\xe0 v\u1eadn h\xe0nh nh\xe2n s\u1ef1.","Worked on booking, staff availability, ticketing and check-in across roles. The product also integrates QR/barcode scanning and thermal printing. This is a work summary, not a public source repository.","Tham gia ph\xe1t tri\u1ec3n \u0111\u1eb7t l\u1ecbch, l\u1ecbch r\u1ea3nh nh\xe2n vi\xean, qu\u1ea3n l\xfd l\u01b0\u1ee3t v\xe0 check-in theo vai tr\xf2. S\u1ea3n ph\u1ea9m c\u0169ng t\xedch h\u1ee3p qu\xe9t QR/m\xe3 v\u1ea1ch v\xe0 in nhi\u1ec7t. \u0110\xe2y l\xe0 t\xf3m t\u1eaft c\xf4ng vi\u1ec7c, kh\xf4ng ph\u1ea3i repo c\xf4ng khai.",B.DH,B.E5,B.Es,null,null,null,"D\u1ef1 \xe1n n\u1ed9i b\u1ed9, kh\xf4ng c\xf3 sandbox c\xf4ng khai. Flutter Lab d\xf9ng d\u1eef li\u1ec7u m\xf4 ph\u1ecfng \u0111\u1ec3 minh ho\u1ea1 c\xe1ch ph\u1ee5c h\u1ed3i k\u1ebft n\u1ed1i.","Internal work; no public sandbox. The public Flutter lab illustrates the connection-recovery pattern with synthetic data.","PRODUCT WORK","D\u1ef0 \xc1N S\u1ea2N PH\u1ea8M")
+B.Er=s(["NestJS","Next.js","Prisma","PostgreSQL"],t.s)
+B.CV=s(["NestJS resolves the tenant context and checks roles before protected operations.","End-to-end tests check that two tenants cannot see each other\u2019s categories; Prisma migrations scope unique constraints by tenant."],t.s)
+B.D7=s(["NestJS x\xe1c \u0111\u1ecbnh tenant v\xe0 ki\u1ec3m tra vai tr\xf2 tr\u01b0\u1edbc c\xe1c thao t\xe1c \u0111\u01b0\u1ee3c b\u1ea3o v\u1ec7.","Test end-to-end ki\u1ec3m tra hai tenant kh\xf4ng xem \u0111\u01b0\u1ee3c danh m\u1ee5c c\u1ee7a nhau; migration Prisma gi\u1edbi h\u1ea1n r\xe0ng bu\u1ed9c duy nh\u1ea5t theo tenant."],t.s)
+B.Ic=new A.dZ("Backend","Multi-tenant CRM","CRM \u0111a t\u1ed5 ch\u1ee9c","NestJS APIs and a Next.js admin interface for shared business workflows.","API NestJS v\xe0 giao di\u1ec7n qu\u1ea3n tr\u1ecb Next.js cho c\xe1c nghi\u1ec7p v\u1ee5 d\xf9ng chung.","Worked across the API, Prisma models and administration UI. Tenant-aware data access and PostgreSQL row-level security helped separate data across organizations.","L\xe0m vi\u1ec7c \u1edf API, m\xf4 h\xecnh Prisma v\xe0 giao di\u1ec7n qu\u1ea3n tr\u1ecb. Truy c\u1eadp theo tenant v\xe0 ch\xednh s\xe1ch b\u1ea3o m\u1eadt theo h\xe0ng c\u1ee7a PostgreSQL h\u1ed7 tr\u1ee3 t\xe1ch d\u1eef li\u1ec7u gi\u1eefa c\xe1c t\u1ed5 ch\u1ee9c.",B.Er,B.CV,B.D7,null,null,null,null,null,"CASE STUDY","CASE STUDY")
+B.Cn=s(["Go","Next.js","PostgreSQL","Docker"],t.s)
+B.DB=s(["Go contributions include device registration, FCM and profile APIs; the app also supports per-room notification preferences.","Attachment validation and upload-size limits are covered by handler and service tests."],t.s)
+B.Dr=s(["\u0110\xf3ng g\xf3p Go g\u1ed3m API \u0111\u0103ng k\xfd thi\u1ebft b\u1ecb, FCM v\xe0 h\u1ed3 s\u01a1; \u1ee9ng d\u1ee5ng c\u0169ng c\xf3 t\xf9y ch\u1ecdn th\xf4ng b\xe1o theo ph\xf2ng.","Test \u1edf handler v\xe0 service ki\u1ec3m tra x\xe1c th\u1ef1c t\u1ec7p \u0111\xednh k\xe8m v\xe0 gi\u1edbi h\u1ea1n t\u1ea3i t\u1ec7p."],t.s)
+B.Ia=new A.dZ("Backend","Alio \xb7 Real-time collaboration","Alio \xb7 C\u1ed9ng t\xe1c th\u1eddi gian th\u1ef1c","Go backend work for a self-hosted chat and voice platform.","Ph\xe1t tri\u1ec3n backend Go cho n\u1ec1n t\u1ea3ng chat v\xe0 g\u1ecdi tho\u1ea1i t\u1ef1 l\u01b0u tr\u1eef.","Worked on backend APIs for device registration, push notifications and profile workflows, in a system with a Next.js client and real-time communication.","Tham gia l\xe0m API \u0111\u0103ng k\xfd thi\u1ebft b\u1ecb, th\xf4ng b\xe1o \u0111\u1ea9y v\xe0 c\u1eadp nh\u1eadt h\u1ed3 s\u01a1 trong h\u1ec7 th\u1ed1ng c\xf3 giao di\u1ec7n Next.js v\xe0 giao ti\u1ebfp th\u1eddi gian th\u1ef1c.",B.Cn,B.DB,B.Dr,null,"https://phamanhtuan-coder.github.io/dart_my_portfolio/alio-demo.html","Render","Demo \u0111\u1ed9c l\u1eadp ch\u1ec9 \u0111\u1ecdc, ki\u1ec3m tra API Go ho\u1ea1t \u0111\u1ed9ng v\xe0 t\u1eeb ch\u1ed1i truy c\u1eadp khi ch\u01b0a x\xe1c th\u1ef1c. Render Free c\xf3 th\u1ec3 m\u1ea5t kho\u1ea3ng m\u1ed9t ph\xfat \u0111\u1ec3 kh\u1edfi \u0111\u1ed9ng. Demo kh\xf4ng c\xf3 nh\u1eafn tin, g\u1ecdi tho\u1ea1i hay truy c\u1eadp production.","The isolated, read-only demo checks the Go API and its authentication boundary. Render Free may take a minute to wake. It does not provide messaging, calls or production access.","LIVE API DEMO","DEMO API \u0110ANG CH\u1ea0Y")
+B.Eg=s(["Next.js","TypeScript","Supabase","Turborepo"],t.s)
+B.Dg=s(["School administrators can manage courses and lessons; parent and school views cover attendance.","The monorepo includes five role-specific portals and a Cloudflare Worker API gateway."],t.s)
+B.Eo=s(["Qu\u1ea3n tr\u1ecb tr\u01b0\u1eddng qu\u1ea3n l\xfd kh\xf3a h\u1ecdc v\xe0 b\xe0i h\u1ecdc; tr\u01b0\u1eddng v\xe0 ph\u1ee5 huynh c\xf3 m\xe0n h\xecnh theo d\xf5i \u0111i\u1ec3m danh.","Monorepo g\u1ed3m n\u0103m c\u1ed5ng theo vai tr\xf2 v\xe0 c\u1ed5ng API tr\xean Cloudflare Workers."],t.s)
+B.I8=new A.dZ("Web","Sapio \xb7 Learning management","Sapio \xb7 Qu\u1ea3n l\xfd h\u1ecdc t\u1eadp","A multi-portal system for students, teachers and school administrators.","H\u1ec7 th\u1ed1ng nhi\u1ec1u c\u1ed5ng cho h\u1ecdc vi\xean, gi\xe1o vi\xean v\xe0 qu\u1ea3n tr\u1ecb tr\u01b0\u1eddng.","Contributed to the shared monorepo and worked on backend services, the API gateway and Supabase integration. No customer or deployment claims are made here.","\u0110\xf3ng g\xf3p v\xe0o monorepo d\xf9ng chung, d\u1ecbch v\u1ee5 backend, c\u1ed5ng API v\xe0 t\xedch h\u1ee3p Supabase.",B.Eg,B.Dg,B.Eo,null,null,null,null,null,"CASE STUDY","CASE STUDY")
+B.Dn=s(["Next.js","Supabase","Tailwind CSS","FCM"],t.s)
+B.Dv=s(["Handles shared flower and seed inventory by role. OCR suggests entries from photos for human review before saving.","Source includes database migrations and browser notifications; the public link opens the introduction, not the private group data."],t.s)
+B.D_=s(["Qu\u1ea3n l\xfd t\u1ed3n hoa v\xe0 h\u1ea1t gi\u1ed1ng theo vai tr\xf2. OCR g\u1ee3i \xfd d\u1eef li\u1ec7u t\u1eeb \u1ea3nh \u0111\u1ec3 ng\u01b0\u1eddi d\xf9ng ki\u1ec3m tra tr\u01b0\u1edbc khi l\u01b0u.","Repo c\xf3 migration v\xe0 th\xf4ng b\xe1o tr\xecnh duy\u1ec7t; link c\xf4ng khai ch\u1ec9 m\u1edf trang gi\u1edbi thi\u1ec7u, kh\xf4ng m\u1edf d\u1eef li\u1ec7u nh\xf3m."],t.s)
+B.Ib=new A.dZ("Web","\u0110\xe0o Nguy\xean \xb7 Operations dashboard","\u0110\xe0o Nguy\xean \xb7 Dashboard v\u1eadn h\xe0nh","An admin workflow for data import, tracking and notifications.","Lu\u1ed3ng qu\u1ea3n tr\u1ecb cho nh\u1eadp d\u1eef li\u1ec7u, theo d\xf5i v\xe0 th\xf4ng b\xe1o.","Worked on spreadsheet import/export, database migrations and browser notifications for a web-based operations tool.","Tham gia nh\u1eadp/xu\u1ea5t b\u1ea3ng t\xednh, migration c\u01a1 s\u1edf d\u1eef li\u1ec7u v\xe0 th\xf4ng b\xe1o tr\xecnh duy\u1ec7t cho c\xf4ng c\u1ee5 v\u1eadn h\xe0nh tr\xean web.",B.Dn,B.Dv,B.D_,null,"https://garden.tekpulse.io.vn/","Vercel \xb7 Supabase","Trang gi\u1edbi thi\u1ec7u tr\xean Vercel m\u1edf c\xf4ng khai. C\xe1c lu\u1ed3ng cho th\xe0nh vi\xean c\u1ea7n \u0111\u0103ng nh\u1eadp v\xe0 ch\u01b0a \u0111\u01b0\u1ee3c ki\u1ec3m tra.","The Vercel landing page is public. Team workflows require sign-in and were not tested.","LIVE LANDING PAGE","TRANG GI\u1edaI THI\u1ec6U \u0110ANG M\u1ede")
+B.Ev=s(["Flutter","Dart","Tests","GitHub Actions"],t.s)
+B.DP=s(["The simulation keeps the last good data and caps retry delays after server failure.","Unit and widget tests cover transitions; the GitHub Actions verify run passed."],t.s)
+B.CT=s(["Demo gi\u1eef d\u1eef li\u1ec7u t\u1ed1t g\u1ea7n nh\u1ea5t v\xe0 gi\u1edbi h\u1ea1n th\u1eddi gian ch\u1edd th\u1eed l\u1ea1i khi m\xe1y ch\u1ee7 l\u1ed7i.","C\xf3 unit test v\xe0 widget test cho tr\u1ea1ng th\xe1i k\u1ebft n\u1ed1i; lu\u1ed3ng ki\u1ec3m tra GitHub Actions \u0111\xe3 qua."],t.s)
+B.Ie=new A.dZ("Mobile","Flutter Realtime Lab","Flutter Realtime Lab","A public, AI-assisted demo of offline states, retry and foreground refresh.","Demo c\xf4ng khai c\xf3 h\u1ed7 tr\u1ee3 AI v\u1ec1 m\u1ea5t m\u1ea1ng, th\u1eed l\u1ea1i v\xe0 l\xe0m m\u1edbi khi quay l\u1ea1i app.","The demo uses synthetic data to distinguish a device going offline from a server outage, with capped exponential backoff and deterministic tests. It contains no employer code.","Demo d\xf9ng d\u1eef li\u1ec7u m\xf4 ph\u1ecfng \u0111\u1ec3 ph\xe2n bi\u1ec7t thi\u1ebft b\u1ecb m\u1ea5t m\u1ea1ng v\u1edbi m\xe1y ch\u1ee7 l\u1ed7i, c\xf3 backoff gi\u1edbi h\u1ea1n v\xe0 ki\u1ec3m th\u1eed x\xe1c \u0111\u1ecbnh. Kh\xf4ng d\xf9ng code n\u1ed9i b\u1ed9.",B.Ev,B.DP,B.CT,"https://github.com/phamanhtuan-coder/flutter-realtime-lab",null,null,"Repo GitHub c\xf4ng khai c\xf3 \u1ea3nh, test v\xe0 h\u01b0\u1edbng d\u1eabn ch\u1ea1y m\xe1y local.","Public GitHub source, screenshot, and test suite. Run locally from the README.","PUBLIC SOURCE","M\xc3 NGU\u1ed2N M\u1ede XEM")
+B.Ci=s(["Responsive Web","Product Catalog"],t.s)
+B.Id=new A.dZ("Web","Scentio","Scentio","A fragrance catalog demo organized for product discovery.","Demo catalogue n\u01b0\u1edbc hoa, t\u1eadp trung v\xe0o lu\u1ed3ng kh\xe1m ph\xe1 s\u1ea3n ph\u1ea9m.","A TekPulse demo that presents a fragrance catalog on desktop and mobile. The public storefront is available for browsing; no claim is made about payments or order processing.","Demo TekPulse tr\xecnh b\xe0y catalogue n\u01b0\u1edbc hoa tr\xean desktop v\xe0 \u0111i\u1ec7n tho\u1ea1i. C\xf3 th\u1ec3 xem storefront c\xf4ng khai; kh\xf4ng x\xe1c nh\u1eadn thanh to\xe1n ho\u1eb7c x\u1eed l\xfd \u0111\u01a1n h\xe0ng.",B.Ci,B.b7,B.b7,null,"https://scentio.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
+B.DE=s(["Responsive Web","Service Website"],t.s)
+B.I5=new A.dZ("Web","An Nhi\xean Spa","An Nhi\xean Spa","A service discovery website for a sample spa brand.","Website gi\u1edbi thi\u1ec7u d\u1ecbch v\u1ee5 cho th\u01b0\u01a1ng hi\u1ec7u spa m\u1eabu.","This TekPulse demo organizes spa services and introductory content around a responsive layout. The public pages can be browsed; booking and form submissions are not part of this verification.","Demo TekPulse s\u1eafp x\u1ebfp d\u1ecbch v\u1ee5 v\xe0 n\u1ed9i dung gi\u1edbi thi\u1ec7u spa theo b\u1ed1 c\u1ee5c responsive. Trang c\xf4ng khai m\u1edf \u0111\u01b0\u1ee3c; ch\u01b0a x\xe1c minh g\u1eedi form ho\u1eb7c \u0111\u1eb7t l\u1ecbch.",B.DE,B.b7,B.b7,null,"https://spa.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
+B.Ed=s(["Landing Page","Responsive Web"],t.s)
+B.I9=new A.dZ("Web","Northstar Studio","Northstar Studio","A responsive landing-page demo for a studio.","Demo landing page responsive cho m\u1ed9t studio.","A public TekPulse landing-page example. The focus is page hierarchy, service presentation and usability across screen sizes.","V\xed d\u1ee5 landing page c\xf4ng khai c\u1ee7a TekPulse, t\u1eadp trung v\xe0o ph\xe2n c\u1ea5p n\u1ed9i dung, gi\u1edbi thi\u1ec7u d\u1ecbch v\u1ee5 v\xe0 kh\u1ea3 n\u0103ng d\xf9ng tr\xean nhi\u1ec1u k\xedch c\u1ee1 m\xe0n h\xecnh.",B.Ed,B.b7,B.b7,null,"https://landing.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
+B.Eu=s(["Property Listings","Responsive Web"],t.s)
+B.I4=new A.dZ("Web","Real estate catalog","Catalogue b\u1ea5t \u0111\u1ed9ng s\u1ea3n","A sample property-listing site for browsing real-estate content.","Website m\u1eabu \u0111\u1ec3 duy\u1ec7t danh s\xe1ch b\u1ea5t \u0111\u1ed9ng s\u1ea3n.","A public TekPulse demonstration of property presentation and responsive listing layouts. It is a sample catalog, not a claim about current property availability.","Demo c\xf4ng khai c\u1ee7a TekPulse v\u1ec1 tr\xecnh b\xe0y v\xe0 b\u1ed1 c\u1ee5c danh s\xe1ch b\u1ea5t \u0111\u1ed9ng s\u1ea3n responsive. \u0110\xe2y l\xe0 catalogue m\u1eabu, kh\xf4ng x\xe1c nh\u1eadn t\xecnh tr\u1ea1ng giao d\u1ecbch.",B.Eu,B.b7,B.b7,null,"https://estate.tekpulse.io.vn/",null,null,null,"LIVE WEB DEMO","DEMO WEB \u0110ANG M\u1ede")
+B.Ee=s(["Next.js","TypeScript","Supabase"],t.s)
+B.Dc=s(["The Next.js site has bilingual routing and a structured portfolio gallery with case-study pages.","The catalog includes pricing and custom quote flows; the site also has a lead intake flow."],t.s)
+B.Dq=s(["Website Next.js c\xf3 \u0111i\u1ec1u h\u01b0\u1edbng song ng\u1eef, danh m\u1ee5c d\u1ef1 \xe1n v\xe0 trang case study ri\xeang.","Catalogue c\xf3 b\u1ea3ng gi\xe1 v\xe0 lu\u1ed3ng b\xe1o gi\xe1 t\xf9y ch\u1ec9nh; website c\u0169ng c\xf3 lu\u1ed3ng ti\u1ebfp nh\u1eadn li\xean h\u1ec7."],t.s)
+B.I7=new A.dZ("Web","Aurora \xb7 TekPulse","Aurora \xb7 TekPulse","The bilingual studio site and project catalog.","Website studio song ng\u1eef v\xe0 catalogue d\u1ef1 \xe1n.","The site brought a studio introduction, bilingual navigation and selected work into a single Next.js experience. The former public VPS endpoint is not currently serving the application.","Website Next.js gom gi\u1edbi thi\u1ec7u studio, \u0111i\u1ec1u h\u01b0\u1edbng song ng\u1eef v\xe0 d\u1ef1 \xe1n ti\xeau bi\u1ec3u. \u0110\u1ecba ch\u1ec9 VPS c\xf4ng khai c\u0169 hi\u1ec7n ch\u01b0a ph\u1ee5c v\u1ee5 \u1ee9ng d\u1ee5ng.",B.Ee,B.Dc,B.Dq,null,null,null,null,null,"VPS OFFLINE","VPS T\u1ea0M D\u1eeaNG")
+B.iz=s([B.I6,B.Ic,B.Ia,B.I8,B.Ib,B.Ie,B.Id,B.I5,B.I9,B.I4,B.I7],A.ah("x<dZ>"))
 B.Et=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.ip=new A.ev(100)
 B.B1=new A.ev(200)
@@ -73706,8 +73710,8 @@ B.j7=new A.pr(1,"nextLine")
 B.fn=new A.pr(2,"forward")
 B.fo=new A.pr(3,"backward")
 B.cV=new A.wu(2,"none")
-B.vG=new A.ks(null,null,B.cV,B.ix,!0)
-B.vH=new A.ks(null,null,B.cV,B.ix,!1)
+B.vG=new A.ks(null,null,B.cV,B.iw,!0)
+B.vH=new A.ks(null,null,B.cV,B.iw,!1)
 B.u=new A.kt(0,"next")
 B.z=new A.kt(1,"previous")
 B.B=new A.kt(2,"end")
@@ -74791,7 +74795,7 @@ s($,"aCh","ao6",()=>new A.KN())
 r($,"aC1","anW",()=>{var q=A.ah("~(bW<aF>)")
 return A.aO([B.PE,A.ahH(!0),B.Pw,A.ahH(!1),B.PU,new A.FM(A.v6(q)),B.PP,new A.EH(A.v6(q)),B.PS,new A.Fd(A.v6(q)),B.PD,new A.CV(A.v6(q)),B.wH,A.atS(),B.PT,new A.Fh(A.v6(q)),B.Q3,new A.Hk(A.v6(q))],t.u,t.od)})
 s($,"azW","ada",()=>{var q,p,o,n=t.v,m=A.u(t.V,n)
-for(q=A.ah("Y"),p=0;p<2;++p){o=B.iz[p]
+for(q=A.ah("Y"),p=0;p<2;++p){o=B.iy[p]
 m.J(0,A.aO([A.ds(B.ao,!1,!1,!1,o),B.k9,A.ds(B.ao,!1,!0,!1,o),B.kc,A.ds(B.ao,!0,!1,!1,o),B.ka,A.ds(B.ap,!1,!0,!1,o),B.em,A.ds(B.ap,!0,!1,!1,o),B.kb],q,n))}m.m(0,B.vW,B.el)
 m.m(0,B.fC,B.en)
 m.m(0,B.fD,B.eo)
@@ -74847,7 +74851,7 @@ q.m(0,B.ji,B.ep)
 q.m(0,B.jj,B.eq)
 return q})
 s($,"aA1","agd",()=>{var q,p,o,n=t.v,m=A.u(t.V,n)
-for(q=A.ah("Y"),p=0;p<2;++p){o=B.iz[p]
+for(q=A.ah("Y"),p=0;p<2;++p){o=B.iy[p]
 m.J(0,A.aO([A.ds(B.ao,!1,!1,!1,o),B.k9,A.ds(B.ao,!0,!1,!1,o),B.kc,A.ds(B.ao,!1,!1,!0,o),B.ka,A.ds(B.ap,!1,!1,!1,o),B.el,A.ds(B.ap,!0,!1,!1,o),B.em,A.ds(B.ap,!1,!1,!0,o),B.kb],q,n))}m.m(0,B.fC,B.en)
 m.m(0,B.fD,B.eo)
 m.m(0,B.fE,B.dc)
@@ -74911,7 +74915,7 @@ q.m(0,B.ji,B.ep)
 q.m(0,B.jj,B.eq)
 return q})
 s($,"aA2","age",()=>{var q,p,o,n=t.v,m=A.u(t.V,n)
-for(q=A.ah("Y"),p=0;p<2;++p){o=B.iz[p]
+for(q=A.ah("Y"),p=0;p<2;++p){o=B.iy[p]
 m.J(0,A.aO([A.ds(B.ao,!1,!1,!1,o),B.m,A.ds(B.ap,!1,!1,!1,o),B.m,A.ds(B.ao,!0,!1,!1,o),B.m,A.ds(B.ap,!0,!1,!1,o),B.m,A.ds(B.ao,!1,!0,!1,o),B.m,A.ds(B.ap,!1,!0,!1,o),B.m,A.ds(B.ao,!1,!1,!0,o),B.m,A.ds(B.ap,!1,!1,!0,o),B.m],q,n))}m.J(0,B.qx)
 for(n=$.OX().gby().gR(0);n.t();)m.m(0,n.gI(),B.m)
 m.m(0,B.vS,B.m)
