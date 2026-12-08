@@ -554,7 +554,9 @@ class _HomePageState extends State<HomePage> {
           TextButton(
             onPressed: () => open(p.liveUrl!),
             child: Text(
-              (p.host == null
+              (p.status == 'LIVE API DEMO'
+                  ? t('Open API demo', 'Mở demo API')
+                  : p.host == null
                   ? t('Open live demo', 'Mở demo đang chạy')
                   : (p.status == 'SIGN-IN PAGE'
                         ? t('Open sign-in page', 'Xem trang đăng nhập')
@@ -611,7 +613,9 @@ class _HomePageState extends State<HomePage> {
             onPressed: () => open(p.liveUrl!),
             icon: const Icon(Icons.north_east, size: 16),
             label: Text(
-              (p.host == null
+              (p.status == 'LIVE API DEMO'
+                  ? t('Open API demo', 'Mở demo API')
+                  : p.host == null
                   ? t('Open demo', 'Mở demo')
                   : (p.status == 'SIGN-IN PAGE'
                         ? t('Open sign-in page', 'Xem trang đăng nhập')

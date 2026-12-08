@@ -68,7 +68,8 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Scentio'), findsOneWidget);
       expect(find.text('An Nhiên Spa'), findsOneWidget);
-      expect(find.text('SIGN-IN PAGE'), findsOneWidget);
+      expect(find.text('LIVE API DEMO'), findsOneWidget);
+      expect(find.text('Open API demo'), findsOneWidget);
       expect(find.text('LIVE LANDING PAGE'), findsOneWidget);
       expect(find.text('Aurora · TekPulse'), findsNothing);
       expect(find.text('Flutter Realtime Lab'), findsNothing);

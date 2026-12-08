@@ -90,14 +90,15 @@ const projects = [
       'Đóng góp Go gồm API đăng ký thiết bị, FCM và hồ sơ; ứng dụng cũng có tùy chọn thông báo theo phòng.',
       'Test ở handler và service kiểm tra xác thực tệp đính kèm và giới hạn tải tệp.',
     ],
-    liveUrl: 'https://alio-web.pages.dev/',
-    host: 'Cloudflare Pages',
-    status: 'SIGN-IN PAGE',
-    statusVi: 'TRANG ĐĂNG NHẬP',
+    liveUrl:
+        'https://phamanhtuan-coder.github.io/dart_my_portfolio/alio-demo.html',
+    host: 'Render',
+    status: 'LIVE API DEMO',
+    statusVi: 'DEMO API ĐANG CHẠY',
     hostNote:
-        'The Cloudflare Pages entry point opens to a sign-in screen. Access beyond that screen, messaging and calls are not verified.',
+        'The isolated, read-only demo checks the Go API and its authentication boundary. Render Free may take a minute to wake. It does not provide messaging, calls or production access.',
     hostNoteVi:
-        'Frontend Cloudflare Pages mở ra trang đăng nhập. Chưa xác minh truy cập sau đăng nhập, nhắn tin hay gọi.',
+        'Demo độc lập chỉ đọc, kiểm tra API Go hoạt động và từ chối truy cập khi chưa xác thực. Render Free có thể mất khoảng một phút để khởi động. Demo không có nhắn tin, gọi thoại hay truy cập production.',
   ),
   PortfolioProject(
     'Web',
