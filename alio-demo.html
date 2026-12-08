@@ -28,6 +28,7 @@ small{display:block;margin-top:1rem}
 <dt><code>GET /api/auth/me</code></dt><dd id="auth"></dd>
 </dl>
 </section>
+<p id="fallback" hidden><a rel="noopener noreferrer" target="_blank" href="https://go-alio-staging-render-b1a9f66.onrender.com/health">GET /health ↗</a> · <a rel="noopener noreferrer" target="_blank" href="https://go-alio-staging-render-b1a9f66.onrender.com/api/auth/me">GET /api/auth/me ↗</a></p>
 <small id="scope">No login or personal data is needed. This demo does not include chat or voice calls and is separate from production.</small>
 </main>
 <script>
@@ -49,6 +50,7 @@ function render() {
  get('run').disabled = state === 'running';
  get('status').textContent = t[state] || '';
  get('checks').hidden = !result;
+ get('fallback').hidden = state !== 'fail';
  if (result) {
    get('health').textContent = 'HTTP ' + result.health + ' · ' + (result.ok ? t.ok : t.expected + ' 200');
    get('auth').textContent = 'HTTP ' + result.auth + ' · ' + (result.auth === 401 ? t.denied : t.expected + ' 401');
@@ -60,11 +62,12 @@ get('run').onclick = async () => {
  state = 'running'; result = undefined; render();
  const controller = new AbortController();
  const timeout = setTimeout(() => controller.abort(), 80000);
- const options = {credentials:'omit', cache:'no-store', signal:controller.signal};
+ const options = {credentials:'omit', signal:controller.signal};
+ const checkId = '?demo=' + Date.now();
  try {
-   const health = await fetch(api + '/health', options);
+   const health = await fetch(api + '/health' + checkId, options);
    const body = health.ok ? await health.json() : null;
-   const auth = await fetch(api + '/api/auth/me', options);
+   const auth = await fetch(api + '/api/auth/me' + checkId, options);
    result = {health:health.status, ok:health.status === 200 && body?.status === 'ok', auth:auth.status};
    state = result.ok && result.auth === 401 ? 'pass' : 'unexpected';
  } catch (_) { state = 'fail'; }
