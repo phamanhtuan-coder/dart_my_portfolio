@@ -13,17 +13,22 @@ void main() {
   testWidgets('desktop shows hero and switches theme', (tester) async {
     await launch(tester, 1280);
     expect(find.text('Explore projects'), findsOneWidget);
-    expect(Theme.of(tester.element(find.byType(Scaffold).first)).brightness,
-        Brightness.dark);
+    expect(
+      Theme.of(tester.element(find.byType(Scaffold).first)).brightness,
+      Brightness.light,
+    );
     await tester.tap(find.byKey(const Key('theme-toggle')));
     await tester.pumpAndSettle();
-    expect(Theme.of(tester.element(find.byType(Scaffold).first)).brightness,
-        Brightness.light);
+    expect(
+      Theme.of(tester.element(find.byType(Scaffold).first)).brightness,
+      Brightness.dark,
+    );
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('narrow layout switches to Vietnamese without overflow',
-      (tester) async {
+  testWidgets('narrow layout switches to Vietnamese without overflow', (
+    tester,
+  ) async {
     await launch(tester, 360);
     await tester.tap(find.byKey(const Key('language-toggle')));
     await tester.pumpAndSettle();
@@ -32,8 +37,9 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('project navigation, filter and detail modal work',
-      (tester) async {
+  testWidgets('project navigation, filter and detail modal work', (
+    tester,
+  ) async {
     await launch(tester, 1280);
     await tester.tap(find.byKey(const Key('hero-work')));
     await tester.pumpAndSettle();
@@ -52,4 +58,21 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(AlertDialog), findsNothing);
   });
+  testWidgets(
+    'live filter excludes unavailable infrastructure and source-only demos',
+    (tester) async {
+      await launch(tester, 1280);
+      await tester.tap(find.byKey(const Key('hero-work')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('filter-Live')));
+      await tester.pumpAndSettle();
+      expect(find.text('Scentio'), findsOneWidget);
+      expect(find.text('An Nhiên Spa'), findsOneWidget);
+      expect(find.text('SIGN-IN PAGE'), findsOneWidget);
+      expect(find.text('LIVE LANDING PAGE'), findsOneWidget);
+      expect(find.text('Aurora · TekPulse'), findsNothing);
+      expect(find.text('Flutter Realtime Lab'), findsNothing);
+      expect(find.text('Open demo'), findsAtLeastNWidgets(4));
+    },
+  );
 }
