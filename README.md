@@ -1,16 +1,22 @@
-# my_portfolio
+# Flutter Portfolio
 
-Flutter project for my personal portfolio
+A responsive personal portfolio built with Flutter and Dart. It presents my background and skills with dedicated mobile and desktop layouts using a dark Material theme.
 
-## Getting Started
+## What to look at
 
-This project is a starting point for a Flutter application.
+- [Home page](lib/pages/home_page.dart): the page composition and responsive layout.
+- [Widgets](lib/widgets): separate mobile and desktop components for the header, hero, about, and skills sections.
+- [App entry point](lib/main.dart): the Material app and theme.
 
-A few resources to get you started if this is your first Flutter project:
+## Run locally
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Use a Flutter SDK with Dart 3.5.1 or newer, as specified in [pubspec.yaml](pubspec.yaml), and Chrome for the web target.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+Open the app at desktop and narrow viewport widths to see the alternate layouts.
+
+This is a personal UI project, not a production customer app. For my mobile and backend focus, see my [GitHub profile](https://github.com/phamanhtuan-coder) or [LinkedIn](https://www.linkedin.com/in/iamphamanhtuan).
