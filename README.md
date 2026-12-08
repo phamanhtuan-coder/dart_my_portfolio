@@ -1,24 +1,34 @@
-# Flutter Portfolio
+# Phạm Anh Tuấn · Flutter Portfolio
 
-A responsive personal portfolio built with Flutter and Dart. It presents my background and skills with dedicated mobile and desktop layouts using a dark Material theme.
+[Open the live portfolio](https://phamanhtuan-coder.github.io/dart_my_portfolio/)
 
-![Desktop preview of the Flutter portfolio](docs/desktop-preview.jpg)
+A bilingual personal portfolio built with Flutter. Browse selected mobile, web and backend work, filter by area, and open project summaries without leaving the site. The layout adapts to mobile and desktop and includes light and dark themes.
 
-## What to look at
+![Desktop preview of the refreshed Flutter portfolio](docs/desktop-preview.jpg)
 
-- [Home page](lib/pages/home_page.dart): the page composition and responsive layout.
-- [Widgets](lib/widgets): separate mobile and desktop components for the header, hero, about, and skills sections.
-- [App entry point](lib/main.dart): the Material app and theme.
+## Run and verify
 
-## Run locally
-
-Use a Flutter SDK with Dart 3.5.1 or newer, as specified in [pubspec.yaml](pubspec.yaml), and Chrome for the web target.
+Use Flutter 3.41 or newer (Dart 3.11 or newer).
 
 ```sh
 flutter pub get
 flutter run -d chrome
+flutter analyze
+flutter test
 ```
 
-Open the app at desktop and narrow viewport widths to see the alternate layouts.
+## Structure
 
-This is a personal UI project, not a production customer app. For my mobile and backend focus, see my [GitHub profile](https://github.com/phamanhtuan-coder) or [LinkedIn](https://www.linkedin.com/in/iamphamanhtuan).
+- [Portfolio content](lib/portfolio_data.dart): curated project summaries and public contact links.
+- [Portfolio page](lib/pages/home_page.dart): responsive layout, filters, project detail, and contact actions.
+- [App theme](lib/main.dart): shared light/dark color scheme and language state.
+
+This repo contains the portfolio site and summaries, not source code or assets from internal projects. The site does not collect form submissions.
+
+## GitHub Pages
+
+```sh
+flutter build web --release --base-href /dart_my_portfolio/
+```
+
+The existing Pages site serves the generated contents from the root of the `gh-pages` branch. Keep `.nojekyll` there; keep Flutter source on `main`.

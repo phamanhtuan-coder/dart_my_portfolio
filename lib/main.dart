@@ -1,22 +1,41 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/pages/home_page.dart';
+import 'pages/home_page.dart';
 
+void main() => runApp(const MyApp());
 
-void main() {
-  runApp(const MyApp());
+class MyApp extends StatefulWidget {
+  const MyApp({super.key});
+  @override
+  State<MyApp> createState() => _MyAppState();
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class _MyAppState extends State<MyApp> {
+  bool light = false;
+  bool vietnamese = false;
 
-  // This widget is the root of your application.
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: "Phạm Anh Tuấn",
-      theme: ThemeData.dark(),
-      debugShowCheckedModeBanner: false,
-      home: const HomePage(),
+  ThemeData makeTheme(bool isLight) {
+    final brightness = isLight ? Brightness.light : Brightness.dark;
+    final primary = isLight ? const Color(0xff824005) : const Color(0xffffc284);
+    final surface = isLight ? const Color(0xfffff9f3) : const Color(0xff12101b);
+    return ThemeData(
+      useMaterial3: true,
+      brightness: brightness,
+      scaffoldBackgroundColor: surface,
+      colorScheme:
+          ColorScheme.fromSeed(seedColor: primary, brightness: brightness)
+              .copyWith(primary: primary, surface: surface),
     );
   }
+
+  @override
+  Widget build(BuildContext context) => MaterialApp(
+        title: 'Phạm Anh Tuấn | Full-Stack Developer',
+        debugShowCheckedModeBanner: false,
+        theme: makeTheme(light),
+        home: HomePage(
+          vietnamese: vietnamese,
+          onToggleLanguage: () => setState(() => vietnamese = !vietnamese),
+          onToggleTheme: () => setState(() => light = !light),
+        ),
+      );
 }

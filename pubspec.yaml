@@ -1,16 +1,17 @@
 name: my_portfolio
-description: "Flutter project for my personal portfolio"
+description: "Phạm Anh Tuấn's personal full-stack and mobile portfolio"
 publish_to: 'none'
 
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.5.1
+  sdk: ^3.11.0
 
 dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:
