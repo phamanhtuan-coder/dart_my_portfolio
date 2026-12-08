@@ -75,4 +75,25 @@ void main() {
       expect(find.text('Open demo'), findsAtLeastNWidgets(4));
     },
   );
+  testWidgets('accented title lines have separate vertical bounds on phones', (
+    tester,
+  ) async {
+    await launch(tester, 320);
+    final upper = tester.getRect(find.byKey(const Key('name-first-line')));
+    final lower = tester.getRect(find.byKey(const Key('name-second-line')));
+    expect(lower.top, greaterThanOrEqualTo(upper.bottom));
+    expect(upper.right, lessThanOrEqualTo(320));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('engineering showcase switches its example', (tester) async {
+    await launch(tester, 1280);
+    final backend = find.byKey(const Key('stack-1'));
+    await tester.ensureVisible(backend);
+    await tester.pumpAndSettle();
+    await tester.tap(backend);
+    await tester.pumpAndSettle();
+    expect(find.text('Keep tenant data separate'), findsOneWidget);
+    expect(find.text('Design for bad connections'), findsNothing);
+  });
 }

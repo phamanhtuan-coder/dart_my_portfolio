@@ -15,16 +15,21 @@ class _MyAppState extends State<MyApp> {
 
   ThemeData makeTheme(bool isLight) {
     final brightness = isLight ? Brightness.light : Brightness.dark;
-    final primary = isLight ? const Color(0xff9d2d20) : const Color(0xfff3a393);
-    final surface = isLight ? const Color(0xfff6f3eb) : const Color(0xff191917);
+    final primary = isLight ? const Color(0xff9d2d20) : const Color(0xff9de1cf);
+    final surface = isLight ? const Color(0xfff6f3eb) : const Color(0xff11171f);
     return ThemeData(
       useMaterial3: true,
       brightness: brightness,
       scaffoldBackgroundColor: surface,
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: primary,
-        brightness: brightness,
-      ).copyWith(primary: primary, surface: surface),
+      colorScheme:
+          ColorScheme.fromSeed(
+            seedColor: primary,
+            brightness: brightness,
+          ).copyWith(
+            primary: primary,
+            onPrimary: isLight ? Colors.white : const Color(0xff0c2621),
+            surface: surface,
+          ),
     );
   }
 

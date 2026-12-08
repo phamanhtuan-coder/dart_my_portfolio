@@ -2,7 +2,7 @@
 
 [Open the live portfolio](https://phamanhtuan-coder.github.io/dart_my_portfolio/)
 
-A bilingual personal portfolio built with Flutter. Browse an editorial project index with short contribution summaries, a stack, and links that distinguish public demos and landing pages from sign-in only projects and case studies. The layout adapts to mobile and desktop and includes light and dark themes.
+A bilingual personal portfolio built with Flutter. Browse an editorial project index with short contribution summaries, a stack, and links that distinguish public demos and landing pages from sign-in only projects and case studies. The layout adapts to mobile and desktop and includes light and dark themes. The interactive engineering notes cover mobile reliability, tenant isolation and role-based web workflows.
 
 ![Desktop preview of the refreshed Flutter portfolio](docs/desktop-preview.jpg)
 

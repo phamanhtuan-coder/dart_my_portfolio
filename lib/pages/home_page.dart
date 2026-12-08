@@ -24,13 +24,14 @@ class _HomePageState extends State<HomePage> {
       contact = GlobalKey();
   final scroll = ScrollController();
   String filter = 'All';
+  int stackChoice = 0;
   String t(String en, String vi) => widget.vietnamese ? vi : en;
   bool get dark => Theme.of(context).brightness == Brightness.dark;
-  Color get ink => dark ? const Color(0xfff4f0e6) : const Color(0xff20211d);
-  Color get muted => dark ? const Color(0xffc0bcb0) : const Color(0xff58584e);
+  Color get ink => dark ? const Color(0xffeff5fa) : const Color(0xff20211d);
+  Color get muted => dark ? const Color(0xffaebdcb) : const Color(0xff58584e);
   Color get accent => Theme.of(context).colorScheme.primary;
-  Color get border => dark ? const Color(0xff45443c) : const Color(0xffd2ccbf);
-  Color get panel => dark ? const Color(0xff22221e) : const Color(0xfffbf8f0);
+  Color get border => dark ? const Color(0xff364454) : const Color(0xffd2ccbf);
+  Color get panel => dark ? const Color(0xff18222e) : const Color(0xfffbf8f0);
 
   @override
   void dispose() {
@@ -215,17 +216,39 @@ class _HomePageState extends State<HomePage> {
           ),
         ),
         const SizedBox(height: 15),
-        Text(
-          'Phạm Anh\nTuấn.',
-          key: const Key('editorial-title'),
-          style: TextStyle(
-            fontFamily: 'Georgia',
-            color: ink,
-            fontSize: wide ? 102 : 57,
-            height: .93,
-            letterSpacing: wide ? -6.5 : -3.4,
-            fontWeight: FontWeight.w700,
-          ),
+        LayoutBuilder(
+          builder: (context, bounds) {
+            final size = (bounds.maxWidth * (wide ? .153 : .163))
+                .clamp(33.0, wide ? 94.0 : 61.0)
+                .toDouble();
+            final nameStyle = TextStyle(
+              color: ink,
+              fontSize: size,
+              height: 1.22,
+              fontWeight: FontWeight.w800,
+            );
+            return Semantics(
+              header: true,
+              label: 'Phạm Anh Tuấn',
+              excludeSemantics: true,
+              child: Column(
+                key: const Key('editorial-title'),
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Phạm Anh',
+                    key: const Key('name-first-line'),
+                    style: nameStyle,
+                  ),
+                  Text(
+                    'Tuấn.',
+                    key: const Key('name-second-line'),
+                    style: nameStyle,
+                  ),
+                ],
+              ),
+            );
+          },
         ),
         const SizedBox(height: 20),
         Text(
@@ -276,7 +299,7 @@ class _HomePageState extends State<HomePage> {
           height: wide ? 380 : 232,
           clipBehavior: Clip.hardEdge,
           decoration: BoxDecoration(
-            color: dark ? const Color(0xff34342d) : const Color(0xffe2dccd),
+            color: dark ? const Color(0xff243341) : const Color(0xffe2dccd),
             border: Border.all(color: border),
           ),
           child: Align(
@@ -357,6 +380,125 @@ class _HomePageState extends State<HomePage> {
     );
   }
 
+  Widget reveal(Widget child) {
+    if (MediaQuery.disableAnimationsOf(context)) return child;
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 320),
+      curve: Curves.easeOutCubic,
+      child: child,
+      builder: (_, value, child) => Opacity(
+        opacity: value,
+        child: Transform.translate(
+          offset: Offset(0, 7 * (1 - value)),
+          child: child,
+        ),
+      ),
+    );
+  }
+
+  Widget stackBlock() {
+    final tracks = [
+      (
+        t('Mobile', 'Mobile'),
+        t('Design for bad connections', 'Thiết kế cho mạng chập chờn'),
+        t(
+          'In a POS workflow, losing the network is different from a server outage. Keep the last good state, then retry with a cap when the connection returns.',
+          'Trong luồng POS, mất mạng khác với máy chủ lỗi. Giữ trạng thái tốt gần nhất rồi thử kết nối lại có giới hạn.',
+        ),
+        ['Flutter', 'Riverpod', 'Socket.IO'],
+        'APP   →   CONNECTION STATE   →   RETRY',
+      ),
+      (
+        t('Backend', 'Backend'),
+        t('Keep tenant data separate', 'Tách dữ liệu giữa các tổ chức'),
+        t(
+          'For a multi-tenant CRM, tenant context and role checks belong on the server. Isolation tests check that an account cannot read another tenant’s records.',
+          'Với CRM đa tenant, backend kiểm tra tenant và vai trò. Test cách ly kiểm tra tài khoản không đọc được dữ liệu của tenant khác.',
+        ),
+        ['NestJS', 'Go', 'PostgreSQL', 'Prisma'],
+        'REQUEST   →   TENANT CONTEXT   →   DATA',
+      ),
+      (
+        t('Web', 'Web'),
+        t('Build for the people using it', 'Xây theo nghiệp vụ người dùng'),
+        t(
+          'Different roles need different views. Sapio separates student, teacher, parent, and administration workflows; the garden dashboard centers on inventory.',
+          'Mỗi nhóm người dùng cần luồng riêng. Sapio tách luồng học viên, giáo viên, phụ huynh và quản trị; dashboard Đào Nguyên tập trung vào tồn kho.',
+        ),
+        ['Next.js', 'TypeScript', 'Supabase'],
+        'ROLE   →   WORKFLOW   →   INTERFACE',
+      ),
+    ];
+    final track = tracks[stackChoice];
+    return shell(
+      Container(
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(19, 17, 19, 19),
+        decoration: BoxDecoration(
+          color: panel,
+          border: Border.all(color: border),
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            label(t('FIELD NOTES  /  ENGINEERING', 'GHI CHÚ KỸ THUẬT')),
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 8,
+              runSpacing: 7,
+              children: [
+                for (var i = 0; i < tracks.length; i++)
+                  ChoiceChip(
+                    key: Key('stack-$i'),
+                    label: Text(tracks[i].$1),
+                    selected: stackChoice == i,
+                    onSelected: (_) => setState(() => stackChoice = i),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 14),
+            AnimatedSwitcher(
+              duration: MediaQuery.disableAnimationsOf(context)
+                  ? Duration.zero
+                  : const Duration(milliseconds: 170),
+              layoutBuilder: (current, previous) =>
+                  current ?? const SizedBox.shrink(),
+              child: Column(
+                key: ValueKey(stackChoice),
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  heading(track.$2, 26),
+                  const SizedBox(height: 7),
+                  body(track.$3),
+                  const SizedBox(height: 11),
+                  Text(
+                    track.$5,
+                    style: TextStyle(
+                      color: accent,
+                      fontSize: 12,
+                      letterSpacing: .7,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 7,
+                    runSpacing: 7,
+                    children: track.$4.map(pill).toList(),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+      top: 0,
+      bottom: 19,
+    );
+  }
+
   void projectDetail(PortfolioProject p) => showDialog<void>(
     context: context,
     builder: (dialogContext) => AlertDialog(
@@ -373,6 +515,24 @@ class _HomePageState extends State<HomePage> {
             ),
             const SizedBox(height: 7),
             body(t(p.detail, p.detailVi)),
+            if (p.repoNotes.isNotEmpty) ...[
+              const SizedBox(height: 15),
+              label(t('IMPLEMENTATION NOTES', 'CHI TIẾT KỸ THUẬT')),
+              const SizedBox(height: 5),
+              for (final note
+                  in widget.vietnamese ? p.repoNotesVi : p.repoNotes)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('•  ', style: TextStyle(color: accent)),
+                      Expanded(child: body(note, size: 14)),
+                    ],
+                  ),
+                ),
+            ],
+
             if (p.host != null) ...[const SizedBox(height: 10), pill(p.host!)],
             if (p.hostNote != null) ...[
               const SizedBox(height: 15),
@@ -731,7 +891,8 @@ class _HomePageState extends State<HomePage> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              heroBlock(wide),
+              reveal(heroBlock(wide)),
+              stackBlock(),
               projectBlock(),
               careerBlock(),
               contactBlock(),
