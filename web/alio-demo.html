@@ -19,6 +19,7 @@ small{display:block;margin-top:1rem}
 <a href="./" id="back">Back to portfolio</a>
 <button type="button" id="language" aria-label="Chuyển sang tiếng Việt">Tiếng Việt</button>
 <h1 id="title">Alio · Live API demo</h1>
+<p><a id="web-demo" href="https://alio-demo.tekpulse.io.vn/login" target="_blank" rel="noopener noreferrer">Open the demo sign-in page</a></p>
 <p id="intro">Two read-only requests to the Go backend on Render. The first run can take about a minute while the free service wakes up.</p>
 <button type="button" id="run">Run API checks</button>
 <section aria-live="polite" aria-atomic="true">
@@ -34,8 +35,8 @@ small{display:block;margin-top:1rem}
 <script>
 const api = 'https://alio-api-demo.tekpulse.io.vn';
 const copy = {
- en: {back:'Back to portfolio', title:'Alio · Live API demo', intro:'Two read-only requests to the Go backend on Render. The first run can take about a minute while the free service wakes up.', run:'Run API checks', scope:'No login or personal data is needed. This demo does not include chat or voice calls and is separate from production.', running:'Checking the live API…', pass:'Both checks passed.', unexpected:'One or more responses did not match expectations.', fail:'The API did not respond. Try again in a moment.', ok:'API is running', denied:'Login required, as expected', expected:'Expected HTTP'},
- vi: {back:'Về portfolio', title:'Alio · Demo API trực tiếp', intro:'Gửi hai yêu cầu chỉ đọc đến backend Go trên Render. Lần đầu có thể mất khoảng một phút để máy chủ miễn phí khởi động.', run:'Chạy kiểm tra API', scope:'Không cần đăng nhập hay dữ liệu cá nhân. Demo không có nhắn tin hoặc gọi thoại và tách biệt với production.', running:'Đang kiểm tra API…', pass:'Cả hai bước đều đạt.', unexpected:'Có phản hồi không đúng kỳ vọng.', fail:'Chưa nhận được phản hồi từ API. Bạn thử lại sau ít giây nhé.', ok:'API đang chạy', denied:'Yêu cầu đăng nhập, đúng kỳ vọng', expected:'HTTP kỳ vọng'}
+ en: {webDemo:'Open the demo sign-in page', back:'Back to portfolio', title:'Alio · Live API demo', intro:'Two read-only requests to the Go backend on Render. The first run can take about a minute while the free service wakes up.', run:'Run API checks', scope:'No login or personal data is needed. This demo does not include chat or voice calls and is separate from production.', running:'Checking the live API…', pass:'Both checks passed.', unexpected:'One or more responses did not match expectations.', fail:'The API did not respond. Try again in a moment.', ok:'API is running', denied:'Login required, as expected', expected:'Expected HTTP'},
+ vi: {webDemo:'Mở trang đăng nhập bản demo', back:'Về portfolio', title:'Alio · Demo API trực tiếp', intro:'Gửi hai yêu cầu chỉ đọc đến backend Go trên Render. Lần đầu có thể mất khoảng một phút để máy chủ miễn phí khởi động.', run:'Chạy kiểm tra API', scope:'Không cần đăng nhập hay dữ liệu cá nhân. Demo không có nhắn tin hoặc gọi thoại và tách biệt với production.', running:'Đang kiểm tra API…', pass:'Cả hai bước đều đạt.', unexpected:'Có phản hồi không đúng kỳ vọng.', fail:'Chưa nhận được phản hồi từ API. Bạn thử lại sau ít giây nhé.', ok:'API đang chạy', denied:'Yêu cầu đăng nhập, đúng kỳ vọng', expected:'HTTP kỳ vọng'}
 };
 const get = id => document.getElementById(id);
 let lang = navigator.language.toLowerCase().startsWith('vi') ? 'vi' : 'en';
@@ -44,6 +45,7 @@ function render() {
  const t = copy[lang];
  document.documentElement.lang = lang;
  document.title = t.title;
+ get('web-demo').textContent = t.webDemo;
  for (const id of ['back','title','intro','run','scope']) get(id).textContent = t[id];
  get('language').textContent = lang === 'en' ? 'Tiếng Việt' : 'English';
  get('language').setAttribute('aria-label', lang === 'en' ? 'Chuyển sang tiếng Việt' : 'Switch to English');
