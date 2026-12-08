@@ -2,6 +2,8 @@
 
 A responsive personal portfolio built with Flutter and Dart. It presents my background and skills with dedicated mobile and desktop layouts using a dark Material theme.
 
+![Desktop preview of the Flutter portfolio](docs/desktop-preview.jpg)
+
 ## What to look at
 
 - [Home page](lib/pages/home_page.dart): the page composition and responsive layout.
